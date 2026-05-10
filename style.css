@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh; /* خليها min-height عشان الصفحة تطول مع الكروت */
+    background-color: rgb(214, 207, 221);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0; /* مساحة جمالية حول المحتوى كله */
+}
+
+ 
+.main-header {
+    background-color: #8ba18e; /* اللون الأخضر اللي في صورتك */
+    padding: 10px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* تنسيق اللوجو */
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4a4a4a;
+}
+
+.logo img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.logo span span {
+    color: #8ba18e; /* اللون الأخضر المميز في تصميمك */
+}
+
+/* تحسين شكل السيرش */
+.search-container {
+    background: white;
+    border-radius: 25px;
+    padding: 5px 15px;
+    display: flex;
+    align-items: center;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.search-container:focus-within {
+    border-color: #ff9f1c; /* ينور برتقالي لما تضغطي جواه */
+    box-shadow: 0 0 8px rgba(255, 159, 28, 0.3);
+}
+
+.search-container input {
+    border: none;
+    outline: none;
+    padding: 8px;
+    width: 250px;
+}
+
+/* تأثير الروابط */
+.nav-links a {
+    color: #3b5998; /* لون أزرق هادي */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
+
+.recipesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px; /* وسع المسافات شوية لشكل أشيك */
+    justify-content: center; /* أهم سطر: بيخلي الكروت في نص الشاشة بالظبط */
+    max-width: 1400px; /* بيمنع الكروت تفرش بزيادة في الشاشات العريضة جداً */
+    margin: 0 auto; /* بيخلي الكونتينر نفسه في النص */
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 15px; /* زود الـ padding حاجة بسيطة */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* ظل أنعم وأشيك */
+    border-radius: 12px;
+    transition: transform 0.3s ease; /* أنيميشن لما تقف بالماوس */
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* حركة بسيطة للفوق عند الـ hover */
+}
+
+.card img {
+    width: 100%;
+    height: 200px; /* قللت الارتفاع شوية عشان التوازن البصري */
+    object-fit: cover;
+    border-radius: 8px; /* تدويرة خفيفة للصورة نفسها */
+    margin-bottom: 10px;
+}
